@@ -1,5 +1,5 @@
 # Ingredients
 - Peas
-- Onions
+- Spring onions
 - potatos
 # Instructions
